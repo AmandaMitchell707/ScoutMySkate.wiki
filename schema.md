@@ -11,18 +11,45 @@
 `created_at`         | datetime      | not null
 `updated_at`         | datetime      | not null
 
-  *index on username, unique: true
-  *index on email, unique: true
-  *index on session_token, unique: true
+*index on username, unique: true
+*index on email, unique: true
+*index on session_token, unique: true
 
 
 ## `routes`
 **column name**      | **data type** | **details**
 ---------------------|---------------|-----------------------
 `id`                 | integer       | not null, primary key
-`map`                | integer       | not null
+`map`                | ???           | not null
 `author_id`          | integer       | not null, indexed
 `created_at`         | datetime      | not null
 `updated_at`         | datetime      | not null
 
-  *index on author_id
+*index on author_id
+
+
+## `comments`
+**column name**      | **data type** | **details**
+---------------------|---------------|-----------------------
+`id`                 | integer       | not null, primary key
+`body`               | text          | not null
+`route_id`           | integer       | not null, indexed
+`author_id`          | integer       | not null, indexed
+`created_at`         | datetime      | not null
+`updated_at`         | datetime      | not null
+
+*index on route_id
+*index on author_id
+
+
+## `friends`
+**column name**      | **data type** | **details**
+---------------------|---------------|-----------------------
+`id`                 | integer       | not null, primary key
+`friender_id`        | integer       | not null, indexed
+`friendee_id`        | integer       | not null, indexed
+`created_at`         | datetime      | not null
+`updated_at`         | datetime      | not null
+
+*index on friender_id
+*index on friendee_id

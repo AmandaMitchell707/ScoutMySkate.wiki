@@ -1,5 +1,5 @@
 Welcome to the ScoutMySkate wiki!
 
-[Schema](schema)
+[Schema](Schema)
 
-[State Shape](state shape)
+[State Shape](StateShape)

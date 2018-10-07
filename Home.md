@@ -1,7 +1,7 @@
-Welcome to the ScoutMySkate wiki!
+# Welcome to the ScoutMySkate wiki!
 
-Design Documents
+## Design Documents
 
-[Schema](Schema)
+* [Schema](Schema)
 
-[State Shape](StateShape)
+* [State Shape](StateShape)

@@ -18,17 +18,23 @@
     routes: {
       1: {
         id: 1,
-        map: image1.jpg,
+        mapCenter: [37.4938, 20.9385],
+        zoom: 6,
+        description: "This skate starts downtown and ends up by the river.",
         authorId: 1,
       },
       2: {
         id: 2,
-        map: image2.jpg,
+        mapCenter: [108.6154, 130.4611],
+        zoom: 8,
+        description: "This skate takes you by several SF skate parks.",
         authorId: 1,
       },
       3: {
         id: 3,
-        map: image3.jpg,
+        mapCenter: [18.6115, 164.8865],
+        zoom: 11,
+        description: "This is my favorite skate through the creek path in Burlingame.",
         authorId: 2,
       }
     },
@@ -55,8 +61,8 @@
     friends: {
       1: {
         id: 1,
-        UserId1: 3,
-        UserId2: 2,
+        userId1: 2,
+        userId2: 1,
       }
     }
   },
@@ -64,7 +70,7 @@
     loading: true/false
   },
   errors: {
-    signUp: ["Username has already been taken", "Password is less than 6 characters"],
+    signUp: ["Username is already in use", "Password must be at least 6 characters"],
     login: ["Invalid username and/or password"],
     commentForm: ["Comment body cannot be blank"],
   },

@@ -1,3 +1,4 @@
+## State Shape
 
 ```javascript
 {
@@ -54,8 +55,8 @@
     friends: {
       1: {
         id: 1,
-        frienderId: 3,
-        friendeeId: 2,
+        UserId1: 3,
+        UserId2: 2,
       }
     }
   },

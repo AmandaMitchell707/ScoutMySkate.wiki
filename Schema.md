@@ -23,7 +23,7 @@
 `map_center`         | array         | not null
 `zoom`               | integer       | not null
 `description`        | text          | optional
-`author_id`          | integer       | not null, indexed
+`author_id`          | integer       | not null, foreign key
 `created_at`         | datetime      | not null
 `updated_at`         | datetime      | not null
 
@@ -35,8 +35,8 @@
 ---------------------|---------------|-----------------------
 `id`                 | integer       | not null, primary key
 `body`               | text          | not null
-`route_id`           | integer       | not null, indexed
-`author_id`          | integer       | not null, indexed
+`route_id`           | integer       | not null, foreign key
+`author_id`          | integer       | not null, foreign key
 `created_at`         | datetime      | not null
 `updated_at`         | datetime      | not null
 
@@ -48,11 +48,11 @@
 **column name**      | **data type** | **details**
 ---------------------|---------------|-----------------------
 `id`                 | integer       | not null, primary key
-`friender_id`        | integer       | not null, indexed
-`friendee_id`        | integer       | not null, indexed
+`user_id1`           | integer       | not null, foreign key
+`user_id2`           | integer       | not null, foreign key
 `created_at`         | datetime      | not null
 `updated_at`         | datetime      | not null
 
 * joins table for many to many relationship between users
-* index on friender_id
-* index on friendee_id
+* index on user_id1
+* index on user_id2

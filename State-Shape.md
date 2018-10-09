@@ -21,6 +21,7 @@
         mapCenter: [37.4938, 20.9385],
         zoom: 6,
         description: "This skate starts downtown and ends up by the river.",
+        completion_time: '0:30:00',
         authorId: 1,
       },
       2: {
@@ -28,6 +29,7 @@
         mapCenter: [108.6154, 130.4611],
         zoom: 8,
         description: "This skate takes you by several SF skate parks.",
+        completion_time: '2:30:00',
         authorId: 1,
       },
       3: {
@@ -35,6 +37,7 @@
         mapCenter: [18.6115, 164.8865],
         zoom: 11,
         description: "This is my favorite skate through the creek path in Burlingame.",
+        completion_time: '1:30:00',
         authorId: 2,
       }
     },
@@ -61,8 +64,8 @@
     friends: {
       1: {
         id: 1,
-        userId1: 2,
-        userId2: 1,
+        friender_id: 2,
+        friendee_id: 1,
       }
     }
   },

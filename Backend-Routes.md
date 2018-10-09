@@ -25,3 +25,8 @@
 # `comments`
 * `POST /api/routes/:route_id/comments` - comment on a route
 * `DELETE /api/routes/:route_id/comments` - delete a comment
+
+# `friend`
+* `GET /api/users/:user_id/friends` - shows list of a user's friends
+* `POST /api/users/:user_id/friends` - user can add a friend
+* `DELETE /api/users/:user_id/friends` - user can delete a friend

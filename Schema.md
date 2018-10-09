@@ -23,6 +23,7 @@
 `map_center`         | array         | not null
 `zoom`               | integer       | not null
 `description`        | text          | optional
+`completion_time`    | time          | optional
 `author_id`          | integer       | not null, foreign key
 `created_at`         | datetime      | not null
 `updated_at`         | datetime      | not null
@@ -48,11 +49,12 @@
 **column name**      | **data type** | **details**
 ---------------------|---------------|-----------------------
 `id`                 | integer       | not null, primary key
-`user_id1`           | integer       | not null, foreign key
-`user_id2`           | integer       | not null, foreign key
+`friender_id`        | integer       | not null, foreign key
+`friendee_id`        | integer       | not null, foreign key
 `created_at`         | datetime      | not null
 `updated_at`         | datetime      | not null
 
 * joins table for many to many relationship between users
-* index on user_id1
-* index on user_id2
+* index on friender_id
+* index on friendee_id
+* [friender_id, friendee_id], unique: true

@@ -8,7 +8,8 @@ Scout My Skate is a "Map My Run" clone that allows users to create and track the
 * Users can test out the site with no need to create an account, using a demo login
 * Users cannot create routes or comment on routes unless logged in
 3. **Skate routes using map (10/14/18, 3 days)**
-* Users can create and save new skate routes using the map
+* This will be a CRUD feature: users can create, read, update, and delete skate routes
+* Users can create skate routes using the map
 * Users can view their own saved routes as well as other users' routes
 4. **Friending**
 * Users can friend one another

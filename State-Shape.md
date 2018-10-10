@@ -6,13 +6,21 @@
     users: {
       1: {
         id: 1,
-        username: "metal_monk",
+        firstName: "Amanda",
+        lastName: "Mitchell",
         email: "me@gmail.com",
+        birthDate: "12/04/1989",
+        gender: "female",
+        country: "United States",
       },
       2: {
         id: 2,
-        username: "bonnie_thunders",
+        firstName: "Bonnie",
+        lastName: "Thunders",
         email: "skater@girl.com",
+        birthDate: "09/06/1983",
+        gender: "female",
+        country: "United States",
       }
     },
     routes: {
@@ -21,7 +29,7 @@
         mapCenter: [37.4938, 20.9385],
         zoom: 6,
         description: "This skate starts downtown and ends up by the river.",
-        completion_time: '0:30:00',
+        completionTime: '0:30:00',
         authorId: 1,
       },
       2: {
@@ -29,7 +37,7 @@
         mapCenter: [108.6154, 130.4611],
         zoom: 8,
         description: "This skate takes you by several SF skate parks.",
-        completion_time: '2:30:00',
+        completionTime: '2:30:00',
         authorId: 1,
       },
       3: {
@@ -37,7 +45,7 @@
         mapCenter: [18.6115, 164.8865],
         zoom: 11,
         description: "This is my favorite skate through the creek path in Burlingame.",
-        completion_time: '1:30:00',
+        completionTime: '1:30:00',
         authorId: 2,
       }
     },
@@ -64,8 +72,8 @@
     friends: {
       1: {
         id: 1,
-        friender_id: 2,
-        friendee_id: 1,
+        frienderId: 2,
+        friendeeId: 1,
       }
     }
   },
